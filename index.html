@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lake Agassiz Regional Library | Concept Preview</title>
+<meta name="description" content="Early starting concept preview for the Lake Agassiz Regional Library website, serving 13 branch libraries and 9 LINK sites across seven northwest Minnesota counties.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/larl-favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="concept-banner" id="concept-banner" role="region" aria-label="Concept preview notice">
+  <p class="banner-full"><strong>Early Starting Concept Preview:</strong> Prepared by Northfield Civic Systems for Lake Agassiz Regional Library. Every layout, color, navigation label, and component is fully customizable with LARL staff.</p>
+  <p class="banner-short"><strong>Early concept</strong> by Northfield Civic Systems, fully customizable.</p>
+  <div class="banner-actions">
+    <button type="button" class="banner-btn" id="reviewer-open" aria-haspopup="dialog" aria-controls="reviewer-panel" aria-label="Reviewer notes"><span class="lbl-full" aria-hidden="true">Reviewer notes</span><span class="lbl-short" aria-hidden="true">Notes</span></button>
+    <button type="button" class="banner-btn banner-close" id="banner-close" aria-label="Dismiss concept preview notice">Dismiss</button>
+  </div>
+</div>
+
+<div class="utility">
+  <div class="wrap utility-inner">
+    <span class="utility-region">Serving Becker, Clay, Clearwater, Mahnomen, Norman, Polk, and Wilkin counties</span>
+    <ul class="utility-links">
+      <li><a href="https://catalog.larl.org/MyAccount/Login" rel="noopener">My Account</a></li>
+      <li class="utility-extra"><a href="https://larl.org/donate/" rel="noopener">Donate</a></li>
+      <li class="utility-extra"><a href="https://larl.libnet.info/events" rel="noopener">Event Calendar</a></li>
+      <li class="utility-extra"><a href="https://larl.org/join-our-list/" rel="noopener">Join Our List</a></li>
+    </ul>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#main" aria-label="Lake Agassiz Regional Library home">
+      <img src="assets/larl-logo.png" width="1556" height="411" alt="Lake Agassiz Regional Library">
+    </a>
+    <p class="tagline">Enriching Lives.<br>Strengthening Communities.</p>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#catalog">Explore</a></li>
+        <li><a href="#card">Get a Library Card</a></li>
+        <li><a href="#kids">Kids + Teens</a></li>
+        <li><a href="#digital">Digital Library</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#news">News</a></li>
+        <li class="nav-extra"><a href="https://larl.org/donate/" rel="noopener">Donate</a></li>
+        <li class="nav-extra"><a href="https://larl.libnet.info/events" rel="noopener">Event Calendar</a></li>
+        <li class="nav-extra"><a href="https://larl.org/join-our-list/" rel="noopener">Join Our List</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">13 branch libraries &middot; 9 LINK sites &middot; 7 northwest Minnesota counties</p>
+        <h1 id="hero-title">Your library, across the Red River Valley and lake country.</h1>
+        <p class="lede">Borrow books, eBooks, and audiobooks, find a storytime or workshop near you, and use research tools from Ada to Breckenridge, Moorhead to Bagley.</p>
+
+        <div class="search-panel" id="search">
+          <h2 class="search-title" id="search-label">Search Lake Agassiz Regional Library</h2>
+          <div class="search-tabs" role="tablist" aria-labelledby="search-label">
+            <button type="button" role="tab" id="tab-all" aria-controls="search-body" aria-selected="true" data-scope="all">All</button>
+            <button type="button" role="tab" id="tab-catalog" aria-controls="search-body" aria-selected="false" tabindex="-1" data-scope="catalog">Catalog</button>
+            <button type="button" role="tab" id="tab-events" aria-controls="search-body" aria-selected="false" tabindex="-1" data-scope="events">Events</button>
+            <button type="button" role="tab" id="tab-website" aria-controls="search-body" aria-selected="false" tabindex="-1" data-scope="website">Website</button>
+          </div>
+          <div class="search-body" id="search-body" role="tabpanel" aria-labelledby="tab-all">
+            <form class="search-form" id="search-form" action="https://larl.org/" method="get">
+              <label class="sr-only" for="q" id="q-label">Search the catalog, events, and website</label>
+              <input type="search" id="q" name="s" placeholder="Search the library" autocomplete="off">
+              <button type="submit" class="btn btn-primary" id="search-submit">Search All</button>
+            </form>
+            <p class="search-hint" id="search-hint">Search everything at once, or switch to Catalog, Events, or Website. Website results on this page are a demo.</p>
+            <div class="site-results" id="site-results" role="status" hidden></div>
+          </div>
+        </div>
+
+        <ul class="quick-links" aria-label="Popular tasks">
+          <li><a href="https://catalog.larl.org/" rel="noopener">Search the Catalog</a></li>
+          <li><a href="https://larl.org/get-a-library-card/" rel="noopener">Get a Library Card</a></li>
+          <li><a href="https://larl.libnet.info/events" rel="noopener">Find an Event</a></li>
+          <li><a href="https://larl.libnet.info/reserve" rel="noopener">Reserve a Meeting Room</a></li>
+          <li><a href="https://larl.org/ebooks/" rel="noopener">Libby / OverDrive</a></li>
+        </ul>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="assets/red-river-moorhead.jpg" width="1200" height="800" alt="The Red River of the North flowing between tree-lined banks on a sunny summer day" fetchpriority="high">
+        <figcaption>The Red River of the North between Fargo and Moorhead. Photo: Mx. Granger, <a href="https://commons.wikimedia.org/wiki/File:Red_River_between_Fargo_and_Moorhead.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>. Cropped.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section books" id="catalog" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">From the catalog</p>
+          <h2 id="books-title">Featured Books and New &amp; Notable</h2>
+        </div>
+        <div class="carousel-controls">
+          <button type="button" class="carousel-btn" id="books-prev" aria-controls="books-track" aria-label="Previous featured titles">&#8592;</button>
+          <button type="button" class="carousel-btn" id="books-next" aria-controls="books-track" aria-label="Next featured titles">&#8594;</button>
+          <a class="text-link" href="https://catalog.larl.org/" rel="noopener">Browse the full catalog</a>
+        </div>
+      </div>
+      <div class="chips" id="book-filters" role="group" aria-label="Featured lists">
+        <button type="button" class="chip" aria-pressed="true" data-list="staff">Staff Recommendations</button>
+        <button type="button" class="chip" aria-pressed="false" data-list="new">New &amp; Notable</button>
+        <button type="button" class="chip" aria-pressed="false" data-list="kits">Book Club Kits</button>
+        <button type="button" class="chip" aria-pressed="false" data-list="mnai">MN American Indian Literature Collection</button>
+      </div>
+      <ul class="books-track" id="books-track" tabindex="0" aria-label="Featured titles carousel">
+        <li class="book" data-list="staff"><a href="https://catalog.larl.org/Union/Search?lookfor=Braiding+Sweetgrass&amp;searchSource=local" rel="noopener"><span class="cover cover-a" aria-hidden="true"><span class="cover-kicker">Staff Pick</span></span><span class="book-title">Braiding Sweetgrass</span><span class="book-author">Robin Wall Kimmerer</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="staff"><a href="https://catalog.larl.org/Union/Search?lookfor=The+Night+Circus&amp;searchSource=local" rel="noopener"><span class="cover cover-d" aria-hidden="true"><span class="cover-kicker">Staff Pick</span></span><span class="book-title">The Night Circus</span><span class="book-author">Erin Morgenstern</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="staff"><a href="https://catalog.larl.org/Union/Search?lookfor=Educated+Tara+Westover&amp;searchSource=local" rel="noopener"><span class="cover cover-b" aria-hidden="true"><span class="cover-kicker">Staff Pick</span></span><span class="book-title">Educated</span><span class="book-author">Tara Westover</span></a><p class="book-meta">Audiobook &middot; Sample title</p></li>
+        <li class="book" data-list="staff"><a href="https://catalog.larl.org/Union/Search?lookfor=The+House+in+the+Cerulean+Sea&amp;searchSource=local" rel="noopener"><span class="cover cover-e" aria-hidden="true"><span class="cover-kicker">Staff Pick</span></span><span class="book-title">The House in the Cerulean Sea</span><span class="book-author">TJ Klune</span></a><p class="book-meta">Large Print &middot; Sample title</p></li>
+        <li class="book" data-list="staff"><a href="https://catalog.larl.org/Union/Search?lookfor=Circe+Madeline+Miller&amp;searchSource=local" rel="noopener"><span class="cover cover-f" aria-hidden="true"><span class="cover-kicker">Staff Pick</span></span><span class="book-title">Circe</span><span class="book-author">Madeline Miller</span></a><p class="book-meta">eBook &middot; Sample title</p></li>
+        <li class="book" data-list="staff"><a href="https://catalog.larl.org/Union/Search?lookfor=A+Gentleman+in+Moscow&amp;searchSource=local" rel="noopener"><span class="cover cover-c" aria-hidden="true"><span class="cover-kicker">Staff Pick</span></span><span class="book-title">A Gentleman in Moscow</span><span class="book-author">Amor Towles</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+
+        <li class="book" data-list="new" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=James+Percival+Everett&amp;searchSource=local" rel="noopener"><span class="cover cover-b" aria-hidden="true"><span class="cover-kicker">New</span></span><span class="book-title">James</span><span class="book-author">Percival Everett</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="new" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+Women+Kristin+Hannah&amp;searchSource=local" rel="noopener"><span class="cover cover-d" aria-hidden="true"><span class="cover-kicker">New</span></span><span class="book-title">The Women</span><span class="book-author">Kristin Hannah</span></a><p class="book-meta">Large Print &middot; Sample title</p></li>
+        <li class="book" data-list="new" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Intermezzo+Sally+Rooney&amp;searchSource=local" rel="noopener"><span class="cover cover-a" aria-hidden="true"><span class="cover-kicker">New</span></span><span class="book-title">Intermezzo</span><span class="book-author">Sally Rooney</span></a><p class="book-meta">eBook &middot; Sample title</p></li>
+        <li class="book" data-list="new" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+God+of+the+Woods&amp;searchSource=local" rel="noopener"><span class="cover cover-e" aria-hidden="true"><span class="cover-kicker">New</span></span><span class="book-title">The God of the Woods</span><span class="book-author">Liz Moore</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="new" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=All+Fours+Miranda+July&amp;searchSource=local" rel="noopener"><span class="cover cover-f" aria-hidden="true"><span class="cover-kicker">New</span></span><span class="book-title">All Fours</span><span class="book-author">Miranda July</span></a><p class="book-meta">Audiobook &middot; Sample title</p></li>
+        <li class="book" data-list="new" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+Serviceberry&amp;searchSource=local" rel="noopener"><span class="cover cover-c" aria-hidden="true"><span class="cover-kicker">New</span></span><span class="book-title">The Serviceberry</span><span class="book-author">Robin Wall Kimmerer</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+
+        <li class="book" data-list="kits" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Lessons+in+Chemistry&amp;searchSource=local" rel="noopener"><span class="cover cover-c" aria-hidden="true"><span class="cover-kicker">Book Club Kit</span></span><span class="book-title">Lessons in Chemistry</span><span class="book-author">Bonnie Garmus</span></a><p class="book-meta">Kit &middot; Sample title</p></li>
+        <li class="book" data-list="kits" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+Midnight+Library&amp;searchSource=local" rel="noopener"><span class="cover cover-a" aria-hidden="true"><span class="cover-kicker">Book Club Kit</span></span><span class="book-title">The Midnight Library</span><span class="book-author">Matt Haig</span></a><p class="book-meta">Kit &middot; Sample title</p></li>
+        <li class="book" data-list="kits" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Remarkably+Bright+Creatures&amp;searchSource=local" rel="noopener"><span class="cover cover-e" aria-hidden="true"><span class="cover-kicker">Book Club Kit</span></span><span class="book-title">Remarkably Bright Creatures</span><span class="book-author">Shelby Van Pelt</span></a><p class="book-meta">Kit &middot; Sample title</p></li>
+        <li class="book" data-list="kits" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+Book+Thief&amp;searchSource=local" rel="noopener"><span class="cover cover-d" aria-hidden="true"><span class="cover-kicker">Book Club Kit</span></span><span class="book-title">The Book Thief</span><span class="book-author">Markus Zusak</span></a><p class="book-meta">Kit &middot; Sample title</p></li>
+        <li class="book" data-list="kits" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Where+the+Crawdads+Sing&amp;searchSource=local" rel="noopener"><span class="cover cover-b" aria-hidden="true"><span class="cover-kicker">Book Club Kit</span></span><span class="book-title">Where the Crawdads Sing</span><span class="book-author">Delia Owens</span></a><p class="book-meta">Kit &middot; Sample title</p></li>
+
+        <li class="book" data-list="mnai" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+Round+House+Erdrich&amp;searchSource=local" rel="noopener"><span class="cover cover-f" aria-hidden="true"><span class="cover-kicker">MN Collection</span></span><span class="book-title">The Round House</span><span class="book-author">Louise Erdrich</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="mnai" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Love+Medicine+Erdrich&amp;searchSource=local" rel="noopener"><span class="cover cover-d" aria-hidden="true"><span class="cover-kicker">MN Collection</span></span><span class="book-title">Love Medicine</span><span class="book-author">Louise Erdrich</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="mnai" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Night+Flying+Woman&amp;searchSource=local" rel="noopener"><span class="cover cover-c" aria-hidden="true"><span class="cover-kicker">MN Collection</span></span><span class="book-title">Night Flying Woman</span><span class="book-author">Ignatia Broker</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="mnai" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=The+Seed+Keeper&amp;searchSource=local" rel="noopener"><span class="cover cover-e" aria-hidden="true"><span class="cover-kicker">MN Collection</span></span><span class="book-title">The Seed Keeper</span><span class="book-author">Diane Wilson</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+        <li class="book" data-list="mnai" hidden><a href="https://catalog.larl.org/Union/Search?lookfor=Future+Home+of+the+Living+God&amp;searchSource=local" rel="noopener"><span class="cover cover-a" aria-hidden="true"><span class="cover-kicker">MN Collection</span></span><span class="book-title">Future Home of the Living God</span><span class="book-author">Louise Erdrich</span></a><p class="book-meta">Book &middot; Sample title</p></li>
+      </ul>
+      <p class="list-status sr-only" id="book-status" role="status"></p>
+      <p class="sample-note">Sample titles for this concept. Each title links to a catalog search. In production, featured lists come from the catalog.</p>
+    </div>
+  </section>
+
+  <section class="section events" id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">From the event calendar</p>
+          <h2 id="events-title">Upcoming Events</h2>
+        </div>
+        <a class="text-link" href="https://larl.libnet.info/events" rel="noopener">See all events</a>
+      </div>
+      <div class="chips" id="event-filters" role="group" aria-label="Filter events">
+        <button type="button" class="chip" aria-pressed="true" data-filter="all">All events</button>
+        <button type="button" class="chip" aria-pressed="false" data-filter="kids">Kids + Teens</button>
+        <button type="button" class="chip" aria-pressed="false" data-filter="adults">Adults</button>
+        <button type="button" class="chip" aria-pressed="false" data-filter="allages">All ages</button>
+        <button type="button" class="chip" aria-pressed="false" data-filter="online">Online</button>
+      </div>
+      <ul class="event-grid" id="event-grid">
+        <li class="event-card" data-aud="kids"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">12</span></div><div class="event-body"><p class="event-tag">Kids + Teens</p><h3>Family Storytime</h3><p><time datetime="2027-01-12T10:30">Tuesday, January 12, 10:30 a.m.</time><br>Moorhead Public Library</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="adults"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">14</span></div><div class="event-body"><p class="event-tag">Adults</p><h3>Evening Book Club</h3><p><time datetime="2027-01-14T18:30">Thursday, January 14, 6:30 p.m.</time><br>Detroit Lakes Public Library</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="allages"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">16</span></div><div class="event-body"><p class="event-tag">All ages</p><h3>Community Craft Afternoon</h3><p><time datetime="2027-01-16T13:00">Saturday, January 16, 1:00 p.m.</time><br>Crookston Public Library</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="online adults"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">20</span></div><div class="event-body"><p class="event-tag">Online &middot; Adults</p><h3>Online Author Talk</h3><p><time datetime="2027-01-20T19:00">Wednesday, January 20, 7:00 p.m.</time><br>Online</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="kids"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">21</span></div><div class="event-body"><p class="event-tag">Kids + Teens</p><h3>Teen Game Night</h3><p><time datetime="2027-01-21T16:00">Thursday, January 21, 4:00 p.m.</time><br>Bagley Public Library</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="kids online"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">23</span></div><div class="event-body"><p class="event-tag">Online &middot; Kids + Teens</p><h3>Online Teen Writing Club</h3><p><time datetime="2027-01-23T15:30">Saturday, January 23, 3:30 p.m.</time><br>Online</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="adults"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">26</span></div><div class="event-body"><p class="event-tag">Adults</p><h3>Tech Help Drop-In</h3><p><time datetime="2027-01-26T14:00">Tuesday, January 26, 2:00 p.m.</time><br>Ada Public Library</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+        <li class="event-card" data-aud="allages"><div class="date" aria-hidden="true"><span class="mon">JAN</span><span class="day">28</span></div><div class="event-body"><p class="event-tag">All ages</p><h3>Family Movie Night</h3><p><time datetime="2027-01-28T18:00">Thursday, January 28, 6:00 p.m.</time><br>Hawley Public Library</p><a href="https://larl.libnet.info/events" rel="noopener">Event details</a></div></li>
+      </ul>
+      <p class="list-status" id="event-status" role="status"></p>
+      <p class="sample-note">Sample events with sample dates, shown to demonstrate the event cards and filters. The live calendar is on the <a href="https://larl.libnet.info/events" rel="noopener">LARL event calendar</a>.</p>
+    </div>
+  </section>
+
+  <section class="section locations" id="locations" aria-labelledby="loc-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Find your library</p>
+          <h2 id="loc-title">Branch and LINK Site Directory</h2>
+        </div>
+        <a class="text-link" href="https://larl.org/locations/" rel="noopener">Hours, addresses, and directions</a>
+      </div>
+      <p class="section-intro">Lake Agassiz Regional Library serves Becker, Clay, Clearwater, Mahnomen, Norman, Polk, and Wilkin counties with 13 branch libraries and 9 LINK sites.</p>
+      <div class="dir-grid">
+        <div>
+          <h3 class="dir-heading">13 branch libraries</h3>
+          <ul class="branch-list">
+            <li><a href="https://larl.org/locations/ada/" rel="noopener">Ada Public Library</a></li>
+            <li><a href="https://larl.org/locations/bagley/" rel="noopener">Bagley Public Library</a></li>
+            <li><a href="https://larl.org/locations/barnesville/" rel="noopener">Barnesville Public Library</a></li>
+            <li><a href="https://larl.org/locations/breckenridge/" rel="noopener">Breckenridge Public Library</a></li>
+            <li><a href="https://larl.org/locations/climax/" rel="noopener">Climax Public Library</a></li>
+            <li><a href="https://larl.org/locations/crookston/" rel="noopener">Crookston Public Library</a></li>
+            <li><a href="https://larl.org/locations/detroitlakes/" rel="noopener">Detroit Lakes Public Library</a></li>
+            <li><a href="https://larl.org/locations/fertile/" rel="noopener">Fertile Public Library</a></li>
+            <li><a href="https://larl.org/locations/fosston/" rel="noopener">Fosston Public Library</a></li>
+            <li><a href="https://larl.org/locations/hawley/" rel="noopener">Hawley Public Library</a></li>
+            <li><a href="https://larl.org/locations/mahnomen/" rel="noopener">Mahnomen Public Library</a></li>
+            <li><a href="https://larl.org/locations/mcintosh/" rel="noopener">McIntosh Public Library</a></li>
+            <li><a href="https://larl.org/locations/moorhead/" rel="noopener">Moorhead Public Library</a> <span class="dir-note">Regional office</span></li>
+          </ul>
+        </div>
+        <div class="link-sites">
+          <h3 class="dir-heading">9 LINK sites</h3>
+          <p>LINK sites are smaller community library locations. Patrons can request library items through the catalog or by calling or emailing the LINK site, then schedule a time to pick them up by curbside delivery. LINK sites also have an exterior book drop, and offer services such as printing and wireless printing. <a href="https://larl.org/wirelessprintinglinksite/" rel="noopener">Wireless printing at a LINK site</a></p>
+          <ul class="branch-list link-list">
+            <li><a href="https://larl.org/locations/cormorant/" rel="noopener">Cormorant LINK Site</a></li>
+            <li><a href="https://larl.org/locations/frazee/" rel="noopener">Frazee LINK Site</a></li>
+            <li><a href="https://larl.org/locations/gonvick/" rel="noopener">Gonvick LINK Site</a></li>
+            <li><a href="https://larl.org/locations/halstad/" rel="noopener">Halstad LINK Site</a></li>
+            <li><a href="https://larl.org/locations/hendrum/" rel="noopener">Hendrum LINK Site</a></li>
+            <li><a href="https://larl.org/locations/lakepark/" rel="noopener">Lake Park LINK Site</a></li>
+            <li><a href="https://larl.org/locations/rothsay/" rel="noopener">Rothsay LINK Site</a></li>
+            <li><a href="https://larl.org/locations/twin-valley/" rel="noopener">Twin Valley LINK Site</a></li>
+            <li><a href="https://larl.org/locations/ulen/" rel="noopener">Ulen LINK Site</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cards-row" aria-label="Library services">
+    <div class="wrap three-col">
+      <article class="info-card" id="card">
+        <h2>Get a Library Card</h2>
+        <p>Apply online, renew your card, or download the application. LARL Student Cards are available for area students.</p>
+        <a class="btn btn-secondary" href="https://larl.org/get-a-library-card/" rel="noopener">Apply for a card</a>
+      </article>
+      <article class="info-card" id="digital">
+        <h2>Digital Library</h2>
+        <p>Libby/OverDrive, eMagazines, Ebooks Minnesota, ProQuest Newspapers, and the Indie Author Project, plus the free LARL Connect mobile app.</p>
+        <a class="btn btn-secondary" href="https://larl.org/ebooks/" rel="noopener">Explore digital resources</a>
+      </article>
+      <article class="info-card" id="kids">
+        <h2>Kids + Teens</h2>
+        <p>Summer Reading Program, events for children, educational resources for youth, and interactive learning tools.</p>
+        <a class="btn btn-secondary" href="https://larl.org/kids/" rel="noopener">See kids + teens</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section news" id="news" aria-labelledby="news-title">
+    <div class="wrap news-grid">
+      <div>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">News and announcements</p>
+            <h2 id="news-title">LARL News</h2>
+          </div>
+          <a class="text-link" href="https://larl.org/news/" rel="noopener">All news</a>
+        </div>
+        <ul class="news-list">
+          <li><p class="news-date">Sample post</p><h3><a href="https://larl.org/news/" rel="noopener">Winter storytimes and family programs</a></h3><p>Find storytimes, crafts, and family programs at branches and LINK sites across the region.</p></li>
+          <li><p class="news-date">Sample post</p><h3><a href="https://larl.org/hotspots/" rel="noopener">Borrow a wireless hotspot</a></h3><p>Library cardholders can check out a wireless hotspot for internet access at home or on the go.</p></li>
+          <li><p class="news-date">Sample post</p><h3><a href="https://larl.org/closures/" rel="noopener">Holiday hours and closures</a></h3><p>Check holiday hours and closure notices for your branch or LINK site before you visit.</p></li>
+        </ul>
+        <p class="sample-note">Sample announcements for this concept. Current news is on <a href="https://larl.org/news/" rel="noopener">larl.org/news</a>.</p>
+      </div>
+      <aside class="services-aside" id="services" aria-labelledby="services-title">
+        <h2 id="services-title">We&rsquo;re Here to Help</h2>
+        <ul>
+          <li><a href="https://larl.org/services/homebound-delivery/" rel="noopener">Homebound Delivery</a></li>
+          <li><a href="https://larl.org/services/proctoring/" rel="noopener">Proctoring</a></li>
+          <li><a href="https://larl.org/legalkiosks/" rel="noopener">Legal Kiosks</a></li>
+          <li><a href="https://larl.org/hotspots/" rel="noopener">Wireless Hotspots</a></li>
+          <li><a href="https://larl.org/wirelessprinting/" rel="noopener">Wireless Printing</a></li>
+          <li><a href="https://mnlink.org/" rel="noopener">Interlibrary Loan (MNLINK)</a></li>
+          <li><a href="https://askmn.org/" rel="noopener">Ask MN 24/7 Reference Service</a></li>
+          <li><a href="https://elibrarymn.org/" rel="noopener">eLibrary MN Research Databases</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo" src="assets/larl-logo.png" width="1556" height="411" alt="Lake Agassiz Regional Library">
+      <p>Enriching Lives. Strengthening Communities.</p>
+      <p class="photo-credit">Hero photo: The Red River of the North between Fargo and Moorhead, by Mx. Granger, <a href="https://commons.wikimedia.org/wiki/File:Red_River_between_Fargo_and_Moorhead.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0</a>, cropped.</p>
+    </div>
+    <nav aria-label="About">
+      <h2>About</h2>
+      <ul><li><a href="https://larl.org/trustees/" rel="noopener">Trustees</a></li><li><a href="https://larl.org/contact/" rel="noopener">Contact</a></li><li><a href="https://larl.org/closures/" rel="noopener">Closures</a></li><li><a href="https://larl.org/jobs/" rel="noopener">Jobs</a></li><li><a href="https://larl.org/policies/" rel="noopener">Policies</a></li><li><a href="https://larl.org/privacy/" rel="noopener">Privacy</a></li></ul>
+    </nav>
+    <nav aria-label="Support">
+      <h2>Support the Library</h2>
+      <ul><li><a href="https://larl.org/donate/" rel="noopener">Donate</a></li><li><a href="https://larl.org/presskit/" rel="noopener">Press Kit</a></li><li><a href="https://larl.org/join-our-list/" rel="noopener">Join Our List</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>Early starting concept prepared by <a href="https://civic.northfieldsourcing.com" rel="noopener">Northfield Civic Systems</a> for Lake Agassiz Regional Library. Fully customizable with LARL staff. Sample content is labeled and will be replaced with LARL content. <button type="button" class="footer-reviewer" id="reviewer-open-footer" aria-haspopup="dialog" aria-controls="reviewer-panel">Reviewer notes</button></p>
+  </div>
+</footer>
+
+<dialog class="reviewer-panel" id="reviewer-panel" aria-labelledby="reviewer-title">
+  <div class="reviewer-head">
+    <h2 id="reviewer-title">Reviewer notes for LARL staff</h2>
+    <button type="button" class="banner-btn" id="reviewer-close">Close</button>
+  </div>
+  <p>These notes explain how the concept maps to the RFP. They are for reviewers only and would not appear on the patron-facing site.</p>
+
+  <h3>One matching header on the website, catalog, and event calendar</h3>
+  <p>LARL's FAQ notes that the catalog and the event calendar offer theme and CSS access, and that the main concern is a matching top banner on each site. This preview shows the same header applied to all three.</p>
+  <div class="eco-grid">
+    <figure class="eco-frame">
+      <figcaption><span class="eco-label">Website</span> larl.org</figcaption>
+      <div class="mini-header"><img src="assets/larl-logo.png" alt=""><span class="mini-nav">Explore <span>Get a Library Card</span> <span>Kids + Teens</span> <span>Digital Library</span> Events <span>Locations</span> <span>Services</span> News</span></div>
+      <div class="mini-body"><span class="mini-line w80"></span><span class="mini-line w60"></span><div class="mini-blocks"><span></span><span></span><span></span></div></div>
+    </figure>
+    <figure class="eco-frame">
+      <figcaption><span class="eco-label">Catalog</span> catalog.larl.org</figcaption>
+      <div class="mini-header"><img src="assets/larl-logo.png" alt=""><span class="mini-nav">Explore <span>Get a Library Card</span> <span>Kids + Teens</span> <span>Digital Library</span> Events <span>Locations</span> <span>Services</span> News</span></div>
+      <div class="mini-body aspen"><span class="mini-searchbar"></span><div class="mini-covers"><span></span><span></span><span></span><span></span><span></span></div></div>
+    </figure>
+    <figure class="eco-frame">
+      <figcaption><span class="eco-label">Events</span> larl.libnet.info</figcaption>
+      <div class="mini-header"><img src="assets/larl-logo.png" alt=""><span class="mini-nav">Explore <span>Get a Library Card</span> <span>Kids + Teens</span> <span>Digital Library</span> Events <span>Locations</span> <span>Services</span> News</span></div>
+      <div class="mini-body communico"><div class="mini-cal"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+    </figure>
+  </div>
+
+  <h3>How the homepage pieces would be maintained</h3>
+  <ul>
+    <li><strong>Unified search:</strong> one search bar with All, Catalog, Events, and Website. Catalog searches go to the catalog, and event searches go to the event calendar. The Website results on this concept page are a small demo index.</li>
+    <li><strong>Featured books:</strong> in production, the carousel is a styled catalog component or list feed, so staff update featured lists in the catalog without editing code.</li>
+    <li><strong>Events:</strong> event cards are samples. In production they pull from the event calendar's supported embeddable components, so staff keep entering events once, in the calendar.</li>
+    <li><strong>News:</strong> news posts are managed in the WordPress blogging engine, with categories for closures, hours, and system announcements. Time-sensitive notices can also appear in a site-wide alert bar that staff schedule and expire from the editor.</li>
+    <li><strong>Photography:</strong> LARL will provide brand guidelines and photos. The hero uses an openly licensed regional photo as a stand-in until LARL supplies its own.</li>
+  </ul>
+
+  <h3>From the current LARL news page</h3>
+  <p><a href="https://larl.org/webproposal/" rel="noopener">Request for Proposals: Lake Agassiz Regional Library Website</a>. LARL invites interested firms to submit proposals to design and build a new website, targeting a launch on October 31, 2027.</p>
+</dialog>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
